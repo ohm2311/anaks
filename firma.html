@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Firma - Zinia</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="navbar"></div>
+  <div class="min-h-screen flex flex-col overflow-x-hidden bg-2b313f sm:bg-white">
+    <main class="flex flex-1 flex-col xl:flex-row">
+      <div class="hidden xl:flex lg:w-40 bg-ddfafc items-center justify-center p-8">
+        <img src="assets/visaCard.webp" alt="Amazon Visa Card" class="w-50 max-w-full">
+      </div>
+
+      <section class="w-full flex flex-col justify-center items-center lg:w-60 px-4">
+        <section class="w-full max-w-lg md:max-w-lg lg:max-w-xl xl:max-w-2xl bg-2b313f sm:bg-white rounded-none sm:rounded-md sm:px-6 md:px-8 py-6 text-white sm:text-black">
+          <div class="mb-5">
+            <h2 class="text-lg sm:text-xl md:text-3xl lg:text-4xl font-bold">Bestätigungscode</h2>
+            <p class="mt-2 text-sm sm:text-lg md:text-xl text-gray-300 sm:text-gray-700">
+              Geben Sie den per E‑Mail erhaltenen Code auf Ihrem Mobiltelefon ein. Überprüfen Sie Ihren Posteingang.
+            </p>
+          </div>
+
+          <div class="mb-6 flex gap-2">
+            <input
+              type="tel"
+              id="firma-code-input"
+              inputmode="numeric"
+              maxlength="6"
+              placeholder="Bestätigungscode"
+              class="w-full h-16 rounded-sm border border-gray-600 sm:border-gray-300 bg-white sm:bg-white text-black px-3"
+            >
+            <button
+              type="button"
+              id="firma-continue-btn"
+              class="w-40 h-16 font-bold rounded-sm bg-gray-700 sm:bg-gray-200 text-gray-400 sm:text-gray-500 cursor-not-allowed"
+              onclick="window.location.href='success.html'"
+            >
+              Weiter
+            </button>
+          </div>
+        </section>
+
+        <button
+          type="button"
+          id="firma-resend-btn"
+          class="w-full max-w-md md:max-w-lg lg:max-w-xl xl:max-w-2xl mt-60 md:mt-6 h-16 font-bold rounded-sm border border-gray-600 sm:border-gray-300 bg-transparent text-white sm:text-black hover:opacity-80 disabled:opacity-50"
+        >
+          Erneut anfragen
+        </button>
+      </section>
+    </main>
+  </div>
+  <script src="js/main.js"></script>
+</body>
+</html>

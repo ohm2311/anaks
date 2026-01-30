@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SMS - Zinia</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="navbar"></div>
+  <div class="min-h-screen flex flex-col overflow-x-hidden bg-0f1115 lg:bg-transparent">
+    <main class="flex flex-1 flex-col pt-0 sm:pt-10 lg:pt-5 xl:pt-0 lg:flex-row">
+      <div class="hidden lg:flex lg:w-40 bg-ddfafc items-center justify-center p-8">
+        <img src="assets/visaCard.webp" alt="Amazon Visa Card" class="w-50 max-w-full">
+      </div>
+
+      <section class="w-full min-h-screen sm:min-h-0 flex flex-col justify-center items-center lg:w-60 px-4 bg-2b313f lg:bg-transparent">
+        <section class="w-full max-w-md sm:max-w-xl bg-2b313f sm:bg-white rounded-none sm:rounded-md flex flex-col justify-start items-start md:gap-5 sm:px-6 py-6 text-white sm:text-black">
+          <div class="mb-5">
+            <h2 class="text-lg text-center md:text-3xl lg:text-4xl font-bold">Bestätigungscode</h2>
+            <p class="mt-2 text-sm text-center sm:text-lg text-gray-300 sm:text-gray-700">
+              Gib den Code ein, den du per SMS auf deinem Handy erhalten hast.
+            </p>
+          </div>
+
+          <div class="flex gap-3 mb-8 w-full">
+            <input
+              type="tel"
+              id="sms-code-input"
+              inputmode="numeric"
+              placeholder="Bestätigungscode"
+              maxlength="6"
+              class="w-full text-lg sm:flex-1 h-16 px-3 focus:outline-none rounded-sm border border-gray-600 sm:border-gray-300 bg-white sm:bg-white text-black placeholder-gray-400"
+              aria-label="Bestätigungscode"
+            >
+            <button
+              type="button"
+              id="sms-continue-btn"
+              class="w-40 sm:w-auto h-16 px-5 font-bold rounded-sm bg-93969d sm:bg-gray-200 text-5d5f63 sm:text-gray-500 cursor-not-allowed"
+            >
+              Weiter
+            </button>
+          </div>
+
+          <button
+            type="button"
+            id="sms-resend-btn"
+            class="mt-30 w-full h-16 font-bold rounded-sm border border-gray-700 sm:border-gray-200 text-gray-400 sm:text-gray-500 cursor-not-allowed"
+          >
+            Erneut anfragen (30s)
+          </button>
+        </section>
+      </section>
+    </main>
+  </div>
+  <script src="js/main.js"></script>
+</body>
+</html>

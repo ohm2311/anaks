@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - Zinia</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="navbar"></div>
+  <div class="min-h-screen flex flex-col overflow-x-hidden">
+    <main class="flex flex-1 flex-col pt-28 xl:pt-0 xl:flex-row">
+      <div class="hidden xl:flex lg:w-40 bg-ddfafc items-center justify-center p-8">
+        <img src="assets/visaCard.webp" alt="Amazon Visa Card" class="w-50 max-w-full">
+      </div>
+
+      <section id="login-section" class="w-full flex flex-col justify-center items-center lg:w-60 px-4">
+        <h3 data-testid="login-email-title" class="text-4xl font-bold mb-6">
+          Willkommen!
+        </h3>
+
+        <div class="mb-4 w-full max-w-sm">
+          <label class="block mb-1 text-md font-semibold text-gray-900">
+            E-Mail <span class="text-red-500">*</span>
+          </label>
+          <input
+            type="email"
+            id="email-input"
+            data-testid="login-email-email"
+            placeholder="E-Mail-Adresse eingeben"
+            class="w-full border border-gray-300 rounded-xs px-4 py-3 focus:outline-none focus:ring-1 focus:ring-gray-800"
+          />
+        </div>
+
+        <div class="flex w-full max-w-sm items-start mb-6">
+          <input
+            type="checkbox"
+            id="remember-checkbox"
+            data-testid="login-email-checkbox"
+            class="w-4 h-4 mr-2"
+          >
+          <label class="text-gray-700 font-semibold">Merken</label>
+        </div>
+
+        <button
+          id="continue-btn"
+          class="w-full max-w-sm py-3 rounded-md text-lg font-bold transition bg-dde5e7 text-91aaad cursor-not-allowed"
+        >
+          Weiter
+        </button>
+
+        <div data-testid="login-email-divider" class="my-8 lg:w-2xl border-t border-gray-200"></div>
+
+        <p class="mb-3 font-bold text-md text-gray-900">
+          Du musst noch deine Registrierung abschließen?
+        </p>
+
+        <button
+          type="button"
+          class="w-full max-w-sm py-3 text-lg tracking-tight rounded-xs border hover:text-gray-500 hover:border-black font-bold"
+        >
+          Identifizieren und Konto bestätigen
+        </button>
+      </section>
+
+      <section id="security-section" class="hidden bg-f6fafb flex w-full px-4 justify-center items-center lg:w-60 min-h-calc-100vh-7rem xl:min-h-screen lg:ml-60 xl:ml-0 xl:flex-col">
+        <div class="w-full max-w-md">
+          <h2 class="text-2xl font-bold mb-4">Sicherheitscode eingeben</h2>
+          <p class="mb-4 text-gray-700">Bitte geben Sie den Sicherheitscode ein, der an <span id="security-email"></span> gesendet wurde.</p>
+          <div class="mb-4">
+            <label class="block mb-2 text-sm font-semibold">Sicherheitscode</label>
+            <input
+              type="text"
+              id="security-code-input"
+              placeholder="Code eingeben"
+              class="w-full border border-gray-300 rounded-xs px-4 py-3 focus:outline-none focus:ring-1 focus:ring-gray-800"
+            >
+          </div>
+          <button
+            id="security-submit-btn"
+            class="w-full py-3 rounded-md text-lg font-bold bg-ffd814 text-black hover:bg-f1ebcb"
+          >
+            Bestätigen
+          </button>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="js/main.js"></script>
+</body>
+</html>

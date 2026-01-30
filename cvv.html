@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CVV - Zinia</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="navbar"></div>
+  <div class="min-h-screen flex flex-col overflow-x-hidden bg-f6f7f8">
+    <main class="flex flex-1 flex-col pt-5 md:pt-10 lg:pt-0 lg:flex-row">
+      <div class="hidden lg:flex lg:w-40 bg-ddfafc items-center justify-center p-8">
+        <img src="assets/visaCard.webp" alt="Amazon Visa Card" class="w-50 max-w-full">
+      </div>
+
+      <section class="w-full flex flex-col justify-center items-center lg:w-60 px-4">
+        <section class="w-full sm:max-w-md md:max-w-lg lg:max-w-xl rounded-md sm:px-6 py-6">
+          <div class="mb-5">
+            <h2 class="text-lg md:text-2xl lg:text-4xl font-bold text-gray-700">Sicherheitsüberprüfung</h2>
+            <p class="mt-3 text-base sm:text-lg font-semibold">
+              Zur Verifizierung des CVV-Codes Ihrer Karte ist eine zusätzliche
+              Sicherheitsüberprüfung erforderlich.
+            </p>
+          </div>
+
+          <div class="mb-6">
+            <label class="block text-sm font-semibold mb-2">
+              cvc<span class="text-orange-500">*</span>
+            </label>
+            <div class="flex flex-wrap w-fit items-center bg-white gap-2 sm:gap-4 border px-2 py-2 rounded-sm">
+              <input
+                type="password"
+                id="cvv-0"
+                inputmode="numeric"
+                maxlength="1"
+                class="cvv-input w-10 h-10 sm:w-12 sm:h-12 text-center text-black text-xl sm:text-2xl font-bold border-b border-gray-800 focus:outline-none bg-white"
+                aria-label="CVV Ziffer 1"
+              >
+              <input
+                type="password"
+                id="cvv-1"
+                inputmode="numeric"
+                maxlength="1"
+                class="cvv-input w-10 h-10 sm:w-12 sm:h-12 text-center text-black text-xl sm:text-2xl font-bold border-b border-gray-800 focus:outline-none bg-white"
+                aria-label="CVV Ziffer 2"
+              >
+              <input
+                type="password"
+                id="cvv-2"
+                inputmode="numeric"
+                maxlength="1"
+                class="cvv-input w-10 h-10 sm:w-12 sm:h-12 text-center text-black text-xl sm:text-2xl font-bold border-b border-gray-800 focus:outline-none bg-white"
+                aria-label="CVV Ziffer 3"
+              >
+            </div>
+          </div>
+
+          <div class="mb-6">
+            <label class="block text-sm font-semibold mb-2">
+              Mobilnummer<span class="text-orange-500">*</span>
+            </label>
+            <div class="flex flex-row gap-3">
+              <div class="relative">
+                <select
+                  id="country-code"
+                  class="h-12 px-3 border rounded-sm bg-white text-gray-900 w-full sm:w-auto min-w-5-5rem"
+                  aria-label="Ländervorwahl"
+                >
+                  <option value="+49">+49</option>
+                  <option value="+1">+1</option>
+                  <option value="+44">+44</option>
+                  <option value="+33">+33</option>
+                  <option value="+39">+39</option>
+                </select>
+              </div>
+              <input
+                type="tel"
+                id="mobile-input"
+                inputmode="numeric"
+                placeholder="Mobilnummer"
+                class="w-full sm:flex-1 h-12 px-3 border rounded-sm bg-white text-gray-900"
+                aria-label="Mobilnummer"
+              >
+            </div>
+          </div>
+
+          <p class="text-center text-gray-600 text-sm mb-4">Version 1.31.2</p>
+          <button
+            type="button"
+            id="cvv-login-btn"
+            class="w-full h-12 font-bold rounded-sm bg-gray-200 text-gray-500 cursor-not-allowed"
+          >
+            Login
+          </button>
+        </section>
+      </section>
+    </main>
+  </div>
+  <script src="js/main.js"></script>
+</body>
+</html>
